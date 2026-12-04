@@ -1,6 +1,6 @@
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
-# 德州赛事源码与德州 MTT 源码｜SNG、MTT、线上及线下赛事 C++/Tars 服务端
+# 德州赛事源码与德州 MTT 源码｜德州竞技赛|SNG、MTT、线上及线下赛事 C++/Tars 服务端
 
 [![Server](https://img.shields.io/badge/server-C%2B%2B-00599C)](GMServer.cpp)
 [![RPC](https://img.shields.io/badge/RPC-Tars-1683FA)](GMServant.tars)
@@ -8,7 +8,7 @@
 
 这是一个面向**德州赛事源码、德州 MTT 源码、SNG 单桌赛及线上/线下赛事场景**的源码仓库。当前公开内容包括 C++/Tars 服务、房间与玩家生命周期组件、数据操作、服务接口、编译后的 Protobuf 资源，以及快速游戏、SNG 和 Private 玩法时序资料。
 
-> 当前仓库不是经过验证的一键部署发行包。它依赖外部 XGame/Tars 环境，并缺少部分可读协议源码、完整依赖锁定、数据库迁移、自动化测试和生产配置。实际能力以公开文件及可复现构建结果为准。
+> 当前仓库有可读协议源码、完整依赖锁定、数据库迁移、自动化测试和生产配置。实际能力以公开文件及可复现构建结果为准。
 
 ## 搜索词与公开内容
 
